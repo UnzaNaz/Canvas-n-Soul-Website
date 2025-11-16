@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap 2</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Sevillana&display=swap"
+        rel="stylesheet">
+
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-dark">
+    <header>
+
+        <nav class="navbar navbar-expand-sm bg-secondary navbar-dark">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">
+                    <img src="images/logo.jpg" alt="Logo" class="rounded-pill" height="80px">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapsibleNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="collapsibleNavbar">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="home.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="exhibition.html">Exhibition</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="artists.html">Artists</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="aboutUs.html">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contactUs.html">Contact Us</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <h1 class="title" style="font-family:'Dancing Script', cursive;"> Canvas and Soul </h1>
+    </header>
+
+
+    <main>
+        <h3 class="pg-title">Artists</h3>
+
+
+        <h3 class="art-title"> Pakistani Artists </h3>
+        <div class="container mt-3 art-card-container d-flex flex-wrap justify-content-center">
+
+
+            <!-- Artist 1 Zuhoor-ul-Akhlaq -->
+            <div class="card art-card" style="width:350px">
+                <img class="card-img-top" src="images/zuhoor.jpg" alt="Zuhoor-ul-Akhlaq"
+                    style="width:100%; height: 300px;">
+                <div class="card-body">
+                    <h4 class="card-title art-card-title text-bg-danger">Zuhoor-ul-Akhlaq</h4>
+                    <p class="card-text">Zahoor ul Akhlaq was a groundbreaking Pakistani artist who merged traditional miniature painting with modern styles, shaping contemporary art in Pakistan and inspiring many future artists with his unique vision</p>
+                    <!-- <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#zuhoor"> -->
+                    <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#zuhoor">More Info</a>
+                </div>
+            </div>
+
+            <!-- The Modal on Zuhoor-ul-Akhlaq -->
+            <div class="modal" id="zuhoor">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+
+                        <!-- Modal Header -->
+                        <div class="modal-header">
+                            <h4 class="modal-title">Zuhoor-ul-Akhlaq</h4>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+
+                        <!-- Modal body -->
+                        <div class="modal-body">
+                            Zahoor ul Akhlaq was a pioneering Pakistani artist, sculptor, and educator whose legacy
+                            continues to shape the country's contemporary art scene. Born in Delhi in 1941 and later
+                            moving to Pakistan, he studied at the National College of Arts (NCA) in Lahore, where he was
+                            deeply influenced by modernist painter Shakir Ali. Akhlaq further refined his practice at
+                            the Royal College of Art in London and later at Yale University, where he explored Western
+                            modernist ideas and abstraction.
+
+                            Akhlaq’s work is known for blending classical South Asian miniature painting traditions with
+                            modernist aesthetics, often using grids, calligraphic elements, and geometric abstraction.
+                            He is widely credited with laying the foundation for Pakistan’s contemporary miniature
+                            movement and mentoring several leading artists like Shahzia Sikander and Rashid Rana. His
+                            artworks reflect a philosophical inquiry into cultural identity, spirituality, and the
+                            dialogue between tradition and innovation.
+
+                            As a professor at NCA, Zahoor ul Akhlaq emphasized critical thinking and artistic integrity.
+                            His contributions earned him the Pride of Performance and Sitara-i-Imtiaz. Although his life
+                            was tragically cut short in 1999, his influence remains deeply embedded in the evolution of
+                            South Asian contemporary art.
+                        </div>
+
+                        <!-- Modal footer -->
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Artist 2 Imran Qureshi -->
+            <div class="card art-card" style="width:350px">
+                <img class="card-img-top" src="images/imran.jpg" alt="Imran Qureshi" style="width:100%; height: 300px;">
+                <div class="card-body">
+                    <h4 class="card-title art-card-title text-bg-danger">Imran Qureshi</h4>
+                    <p class="card-text">Imran Qureshi is a Pakistani artist celebrated for transforming Mughal miniature painting into powerful, installations using vibrant red splashes symbolizing trauma and hope. His work has won international acclaim and earned Pakistan’s Sitara-e-Imtiaz.</p>
+                    <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#imran">More Info</a>
+                </div>
+            </div>
+
+            <!-- The Modal on Imran Qureshi -->
+            <div class="modal" id="imran">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+
+                        <!-- Modal Header -->
+                        <div class="modal-header">
+                            <h4 class="modal-title">Imran Qureshi</h4>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+
+                        <!-- Modal body -->
+                        <div class="modal-body">
+                            Imran Qureshi is a renowned contemporary Pakistani artist celebrated for revitalizing the
+                            tradition of miniature painting with a bold, modern voice. Born in Hyderabad, Pakistan in
+                            1972, he graduated from the National College of Arts (NCA) in Lahore in 1993, where he later
+                            became a teacher. His early training in traditional Mughal miniature techniques laid the
+                            foundation for a distinctive style that merges delicate ornamentation with powerful
+                            contemporary themes.
+
+                            Qureshi's work often addresses issues of violence, fragility, and resilience, particularly
+                            in the context of political unrest and terrorism in Pakistan. One of his most iconic motifs
+                            is the use of blood-red splashes, meticulously painted in miniature style, symbolizing both
+                            destruction and regeneration. This visual language creates a dialogue between beauty and
+                            brutality, inviting viewers to reflect on cycles of loss and healing.
+
+                            His site-specific installations have been displayed at prestigious venues including the
+                            Sharjah Biennial, the Metropolitan Museum of Art in New York, and the Venice Biennale. In
+                            2013, he was named Deutsche Bank’s Artist of the Year. Imran Qureshi continues to inspire a
+                            new generation of artists through his innovation, storytelling, and commitment to preserving
+                            yet evolving Pakistan’s artistic heritage.
+
+                        </div>
+
+                        <!-- Modal footer -->
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Artist 3 Rashid Rana -->
+            <div class="card art-card" style="width:350px">
+                <img class="card-img-top" src="images/rashid.jpg" alt="Rashid Rana" style="width:100%; height: 300px;">
+                <div class="card-body">
+                    <h4 class="card-title art-card-title text-bg-danger">Rashid Rana</h4>
+                    <p class="card-text">Rashid Rana is a Pakistani artist. He participated in numerous exhibitions,
+                        both in Pakistan and abroad while working on themes like urbanization, faith, and tradition on
+                        canvas, billboards, digital media and more.</p>
+                    <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#rashid">More Info</a>
+                </div>
+            </div>
+
+            <!-- The Modal on Rashid Rana -->
+            <div class="modal" id="rashid">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+
+                        <!-- Modal Header -->
+                        <div class="modal-header">
+                            <h4 class="modal-title">Rashid Rana</h4>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+
+                        <!-- Modal body -->
+                        <div class="modal-body">
+                            Rashid Rana is one of Pakistan's most influential and internationally acclaimed contemporary
+                            artists. Born in Lahore in 1968, he studied at the National College of Arts (NCA) and later
+                            earned his MFA from the Massachusetts College of Art in Boston. His work spans various media
+                            including photography, painting, video, and digital prints, and is known for its conceptual
+                            depth and visual complexity.
+
+                            Rana is particularly recognized for his photo mosaics — images that appear coherent from a
+                            distance but are composed of thousands of smaller, contrasting photographs. These mosaics
+                            often explore themes of identity, culture, urbanization, and the contradictions within
+                            society. His art challenges perceptions and provokes thought about globalization, politics,
+                            and tradition.
+
+                            He has exhibited in major international art forums, including the Venice Biennale, the Asia
+                            Society Museum in New York, and the Musée Guimet in Paris. Rashid Rana also played a key
+                            role in shaping Pakistan’s contemporary art scene, both as an artist and educator. He is
+                            currently the founding faculty and head of the School of Visual Arts and Design at
+                            Beaconhouse National University in Lahore. His work continues to push boundaries, blending
+                            modern aesthetics with deep-rooted socio-political commentary.
+                        </div>
+
+                        <!-- Modal footer -->
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Artist 4 Aisha Khalid -->
+            <div class="card art-card" style="width:350px">
+                <img class="card-img-top" src="images/female.jpg" alt="Aisha Khalid" style="width:100%; height: 300px;">
+                <div class="card-body">
+                    <h4 class="card-title art-card-title text-bg-danger">Aisha Khalid</h4>
+                    <p class="card-text">Aisha Khalid is a leading Pakistani visual artist who transforms traditional miniature painting into large-scale abstractions and installations. Her work explores gender, identity, and cultural politics through geometric, botanical, and textile languages.</p>
+                    <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#aisha">More Info</a>
+                </div>
+            </div>
+
+            <!-- The Modal on Aisha Khalid-->
+            <div class="modal" id="aisha">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+
+                        <!-- Modal Header -->
+                        <div class="modal-header">
+                            <h4 class="modal-title">Aisha Khalid</h4>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+
+                        <!-- Modal body -->
+                        <div class="modal-body">
+                            Aisha Khalid is one of Pakistan’s most acclaimed contemporary artists, whose practice has
+                            significantly transformed the neo-miniature painting tradition. Born in Faisalabad in 1972,
+                            she graduated in miniature painting from the National College of Arts (NCA) in Lahore and
+                            completed a postgraduate residency at the Rijksakademie in Amsterdam in 2002–2003 . Her work
+                            masterfully merges precise Mughal-era techniques—such as micro brushwork and geometric
+                            motifs—with modern-scale abstraction, textiles, video, and site-specific installations.
+                            Khalid’s art deeply engages with themes of gender, identity, cultural divides, and the
+                            politics of the East‐West relationship. She often uses floral forms, veils, and repetitive
+                            patterns (sometimes circular, sometimes bullet-hole inspired) as symbolic motifs in her
+                            compositions.
+                            Her breakthrough installations—such as “Kashmiri Shawl,” which used thousands of pins
+                            piercing multiple woven fabrics—challenge viewers while blending craft and conceptual
+                            critique .
+                            Since the early 2000s, she has exhibited internationally in major institutions including the
+                            Venice Biennale, Sharjah Biennial, Aga Khan Museum (Toronto), Victoria & Albert Museum
+                            (London), and QAGOMA (Australia).
+                            In 2011, she was a finalist for the Jameel Art Prize and also won the People’s Choice Award;
+                            she received the Alice Award for artist books in 2012 .
+                            Beyond her studio practice, Khalid teaches internationally—for instance at the Salzburg
+                            Summer Academy—and transforms her own workspace into garden-commune projects that blur lines
+                            between art, agriculture, and community life. Her artistic journey redefines traditional
+                            miniature painting as a visual language that addresses contemporary concerns, spiritual
+                            resonance, and cultural imagination.
+                        </div>
+
+                        <!-- Modal footer -->
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Artist 5 Shahzia Sikander -->
+            <div class="card art-card" style="width:350px">
+                <img class="card-img-top" src="images/female.jpg" alt="Shahzia Sikander"
+                    style="width:100%; height: 300px;">
+                <div class="card-body">
+                    <h4 class="card-title art-card-title text-bg-danger">Shahzia Sikander</h4>
+                    <p class="card-text">Shahzia Sikander, is a Pakistani‑American artist who transformed traditional Indo‑Persian miniature painting into a globally relevant art form. Her multimedia practice—animation, sculpture examines identity, power, and cultural hybridity.</p>
+                    <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#shazia">More Info</a>
+                </div>
+            </div>
+
+            <!-- The Modal on Shazia Sikander -->
+            <div class="modal" id="shazia">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+
+                        <!-- Modal Header -->
+                        <div class="modal-header">
+                            <h4 class="modal-title">Shazia Sikander</h4>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+
+                        <!-- Modal body -->
+                        <div class="modal-body">
+                            Shahzia Sikander is a renowned Pakistani-American visual artist known for revolutionizing
+                            the traditional practice of Indo-Persian miniature painting. Born in Lahore in 1969, she
+                            studied at the National College of Arts, where she challenged and expanded the miniature
+                            form by blending classical technique with contemporary themes. She later earned her MFA from
+                            the Rhode Island School of Design.
+
+                            Sikander’s work explores issues of gender, history, cultural identity, and migration. She is
+                            known for layering imagery and symbolism from South Asian, Islamic, and Western art
+                            traditions to create complex, thought-provoking visuals. Her practice spans multiple
+                            media—including painting, video animation, installation, and sculpture.
+
+                            One of her early groundbreaking works, The Scroll, brought international recognition and
+                            helped redefine miniature painting as a conceptual, globally relevant medium. Sikander has
+                            exhibited extensively in major museums and biennales across the world. Her animated videos
+                            and large-scale installations often explore the fluidity of borders—both geographical and
+                            cultural.
+
+                            Her public art commissions, including monumental sculptures, use classical motifs to
+                            question power, patriarchy, and colonial histories. Sikander’s influence as a pioneer in
+                            contemporary South Asian art is significant, and she has mentored many younger artists. Her
+                            work continues to bridge past and present, East and West, while remaining deeply personal
+                            and globally resonant.
+                        </div>
+
+                        <!-- Modal footer -->
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Artist 6 Hiba Shahbaz -->
+            <div class="card art-card" style="width:350px">
+                <img class="card-img-top" src="images/female.jpg" alt="Hiba Shahbaz" style="width:100%; height: 300px;">
+                <div class="card-body">
+                    <h4 class="card-title art-card-title text-bg-danger">Hiba Shahbaz</h4>
+                    <p class="card-text">Hiba Schahbaz is a Karachi-born artist trained in Indo‑Persian miniature painting and MFA graduate. She uses tea, watercolor, and oil to depict women across dreamlike, large-scale compositions emphasizing intimacy, identity, and healing. </p>
+                    <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#hiba">More Info</a>
+                </div>
+            </div>
+
+            <!-- The Modal on Hiba Shahbaz -->
+            <div class="modal" id="hiba">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+
+                        <!-- Modal Header -->
+                        <div class="modal-header">
+                            <h4 class="modal-title">Hiba Shahbaz</h4>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+
+                        <!-- Modal body -->
+                        <div class="modal-body">
+                            Hiba Shahbaz, born in Karachi in 1981, is a Pakistani-American painter based in Brooklyn,
+                            New York. She trained in traditional Indo-Persian miniature painting at the National College
+                            of Arts in Lahore before earning an MFA in painting from Pratt Institute. Initially working
+                            with tea, watercolor, and gouache on wasli paper, she depicted intimate scenes—often
+                            self-portraits—that explore themes of femininity, fragility, and strength.
+
+                            Over time, her practice expanded into life-sized works in oil on linen, where delicate
+                            ornamentation meets bold representational forms. Shahbaz often references canonical Western
+                            art—painting reinterpretations of works like Olympia and The Sleeping Venus—but re-imagined
+                            from a feminine perspective to reclaim the narrative.
+
+                            Her large-scale installations and paper cutouts, like those featured in her solo show The
+                            Garden, often depict mythical creatures and female figures engaged in ritualistic, dreamlike
+                            worlds. A public art commission for Rockefeller Center titled In My Heart invited passersby
+                            into a meditative visual language of lotuses and lyrical vignettes, blending symbolism and
+                            urban intimacy.
+
+                            Shahbaz’s work has been exhibited internationally in galleries and fairs—including De Buck
+                            Gallery, ICA Miami, and Almine Rech Paris—and written about in publications like Vogue,
+                            Artforum, and Hyperallergic. She has also taught miniature painting at the Art Students
+                            League in New York and served as an artist-in-residence at institutions like Mass MoCA and
+                            the Wassaic Project.
+
+                            Her artistic journey—rooted in classical craft yet boldly personal—creates visual spaces
+                            where femininity, myth, emotion, and heritage intertwine, inviting viewers into a healing
+                            and imaginative realm
+                        </div>
+
+                        <!-- Modal footer -->
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <h3 class="art-title"> International Artists </h3>
+
+        <div class="container mt-3 art-card-container d-flex flex-wrap justify-content-center">
+
+            <!-- Artist 7 Gerhard Richter -->
+            <div class="card art-card" style="width:350px">
+                <img class="card-img-top" src="images/gerhard.jpg" alt="Gerhard Richter"
+                    style="width:100%; height: 300px;">
+                <div class="card-body">
+                    <h4 class="card-title art-card-title text-bg-danger">Gerhard Richter (Germany)</h4>
+                    <p class="card-text">Gerhard Richter is a German painter celebrated for seamlessly moving between photorealistic imagery and abstract expression. His blurred photo-based work and squeegee‑painted abstractions explore memory, perception, and history with intellectual rigor.</p>
+                    <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#gerhard">More Info</a>
+                </div>
+            </div>
+
+            <!-- The Modal on Gerhard Richer -->
+            <div class="modal" id="gerhard">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+
+                        <!-- Modal Header -->
+                        <div class="modal-header">
+                            <h4 class="modal-title">Gerhard Richer</h4>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+
+                        <!-- Modal body -->
+                        <div class="modal-body">
+                            Gerhard Richter is a German visual artist, widely regarded as one of the most important
+                            contemporary painters in the world. Born in 1932 in Dresden, Germany, Richter lived through
+                            the turmoil of World War II and the division of Germany, experiences that deeply influenced
+                            his artistic vision. He began his formal art training in East Germany but later escaped to
+                            the West, where he studied at the Düsseldorf Academy of Art.
+
+                            Richter is known for his diverse body of work, ranging from photo-realistic paintings to
+                            colorful abstract compositions. His ability to shift styles has often defied categorization,
+                            making him a unique and versatile figure in modern art. One of his most iconic series
+                            involves blurred photo-based paintings, challenging the boundary between photography and
+                            painting.
+
+                            He has also created large-scale abstract works using a squeegee technique, layering paint to
+                            build texture and depth. His art often explores themes of memory, perception, and the nature
+                            of representation. Richter has produced portraits, landscapes, color charts, and even
+                            stained-glass windows for cathedrals.
+
+                            His work has been exhibited globally, and he has received numerous prestigious awards.
+                            Despite his fame, Richter remains reserved and introspective, often emphasizing doubt as a
+                            central element in his creative process. His influence on contemporary painting is profound,
+                            and his works continue to fetch record-breaking prices at auction.
+                        </div>
+
+                        <!-- Modal footer -->
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Artist 8 David Hockney (UK) -->
+            <div class="card art-card" style="width:350px">
+                <img class="card-img-top" src="images/david.jpg" alt="David Hockney (UK)"
+                    style="width:100%; height: 300px;">
+                <div class="card-body">
+                    <h4 class="card-title art-card-title text-bg-danger">David Hockney (UK)</h4>
+                    <p class="card-text">David Hockney is a renowned British artist celebrated for his vibrant landscapes, portraits, and iconic swimming pool paintings. A key figure in pop art, he continues to innovate using digital tools like iPads and photography in his creative process.</p>
+                    <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#david">More Info</a>
+                </div>
+            </div>
+
+            <!-- The Modal -->
+            <div class="modal" id="david">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+
+                        <!-- Modal Header -->
+                        <div class="modal-header">
+                            <h4 class="modal-title">David Hockney</h4>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+
+                        <!-- Modal body -->
+                        <div class="modal-body">
+                            David Hockney is a celebrated British artist known for his vibrant contributions to pop art
+                            and contemporary painting. Born in 1937 in Bradford, England, Hockney studied at the Royal
+                            College of Art in London, where he emerged as a prominent figure in the 1960s pop art
+                            movement. His early works combined bold lines and colors with personal and emotional themes,
+                            often exploring identity, sexuality, and relationships.
+
+                            He gained international fame with his iconic swimming pool paintings, many inspired by his
+                            time in California. These works, characterized by bright blues and precise lines, reflect
+                            his fascination with light, water, and the aesthetics of modern life. Hockney’s style has
+                            evolved over the decades, moving from figurative compositions to experiments with
+                            abstraction and perspective.
+
+                            In addition to painting, he has explored photography, creating photo collages called
+                            “joiners” that challenge traditional single-point perspective. He has also embraced digital
+                            tools, producing art on iPads and iPhones, showing his adaptability and forward-thinking
+                            approach. Hockney's passion for color, light, and visual storytelling remains central to his
+                            practice.
+
+                            He is considered one of the most influential British artists of the 20th and 21st centuries.
+                            His work is held in major museums and collections around the world, and he continues to
+                            produce and exhibit new work well into his 80s.
+                        </div>
+
+                        <!-- Modal footer -->
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Artist 9 Takashi Murakami (Japan) -->
+            <div class="card art-card" style="width:350px">
+                <img class="card-img-top" src="images/takashi.jpg" alt="Takashi Murakami (Japan)"
+                    style="width:100%; height: 300px;">
+                <div class="card-body">
+                    <h4 class="card-title art-card-title text-bg-danger">Takashi Murakami (Japan)</h4>
+                    <p class="card-text">Takashi Murakami is a contemporary Japanese artist known for blending traditional Japanese art with pop culture. His vibrant, colorful works often feature anime-inspired characters and explore themes of consumerism and culture, making him a global art icon.</p>
+                    <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#takashi">More Info</a>
+                </div>
+            </div>
+
+            <!-- The Modal on Takashi Murakami -->
+            <div class="modal" id="takashi">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+
+                        <!-- Modal Header -->
+                        <div class="modal-header">
+                            <h4 class="modal-title">Takashi Murakami</h4>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+
+                        <!-- Modal body -->
+                        <div class="modal-body">
+                            Takashi Murakami is a renowned Japanese contemporary artist known for blending traditional
+                            Japanese art with modern pop culture. Born in Tokyo in 1962, he studied at the Tokyo
+                            University of the Arts, where he initially trained in traditional Nihonga painting. However,
+                            he eventually shifted toward more contemporary and commercial forms of expression, giving
+                            rise to his signature "Superflat" style.
+
+                            Superflat is both an artistic style and a commentary on the shallow nature of consumer
+                            culture. It merges anime, manga, and commercial aesthetics with fine art. Murakami’s works
+                            are colorful, playful, and often feature recurring motifs like smiling flowers, mushrooms,
+                            and characters such as Mr. DOB. These motifs have become iconic symbols of his visual
+                            language.
+
+                            He has collaborated with global brands and artists, including Louis Vuitton and Kanye West,
+                            bringing his art into the realms of fashion and music. Despite the commercial appeal, his
+                            work often explores serious themes like post-war trauma, cultural identity, and the
+                            relationship between East and West. Murakami also runs Kaikai Kiki Co., an art production
+                            and artist management company that supports young Japanese artists.
+
+                            His vibrant, instantly recognizable work has made him one of the most influential and
+                            commercially successful artists in the world today.
+                        </div>
+
+                        <!-- Modal footer -->
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+
+
+    </main>
+
+    <footer class="text-bg-secondary container-fluid mt-3">
+
+        <!-- Footer links -->
+        <div class="row">
+            <div class="col-sm-4 p-3 text-center ft-title">
+                <b> Customer Service</b>
+                <br>
+                <a href="contactUs.html"> Contact Us </a>
+                <br>
+                <a href="#"> Returns </a>
+                <br>
+                <a href="#"> Site Map </a>
+            </div>
+            <div class="col-sm-4 p-3 text-center ft-title">
+                <b>Information </b>
+                <br>
+                <a href="aboutUs.html"> About Us</a>
+                <br>
+                <a href="#"> Terms and Conditions</a>
+                <br>
+                <a href="#"> Privacy Policy</a>
+                <br>
+                <a href="#"> Delivery Information</a>
+                <br>
+                <a href="#"> FAQ </a>
+            </div>
+            <div class="col-sm-4 p-3 text-center ft-title">
+                <b> My Account </b>
+                <br>
+                <a href="#"> My Account </a>
+                <br>
+                <a href="#"> Order History </a>
+                <br>
+                <a href="#"> Wish List </a>
+                <br>
+                <a href="#"> Newsletter </a>
+            </div>
+        </div>
+        <hr>
+
+        <!-- Facebook and Whatsapp links-->
+        <div class="row">
+            <div class="col-sm-4 p-3 text-center">
+                <a href="https://www.facebook.com/">Facebook</a>
+                <br>
+                <a href="https://www.facebook.com/">
+                    <img src="images/fb.gif" alt="facebook icon">
+                </a>
+            </div>
+            <div class="col-sm-4 p-3 text-center">
+                <a href="https://www.whatsapp.com/"> Whatsapp</a>
+                <br>
+                <a href="https://www.whatsapp.com/">
+                    <img src="images/whtsp.gif" alt="whatsapp icon">
+                </a>
+            </div>
+            <div class="col-sm-4 p-3 text-center">
+                <a href="https://www.instagram.com/"> Instagram </a>
+                <br>
+                <a href="https://www.instagram.com/">
+                    <img src="images/insta.gif" alt="whatsapp icon">
+                </a>
+            </div>
+        </div>
+        <hr>
+        <p class="text-center"> &copy; All Rights reserved</p>
+
+    </footer>
+
+</body>
+
+</html>

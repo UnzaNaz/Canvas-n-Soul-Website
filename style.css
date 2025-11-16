@@ -1,0 +1,388 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+
+
+.header {
+    min-height: 100vh;
+    width: 100%;
+    /* background-image: url('images/headbg2.jpg'); */
+    background-image: linear-gradient(rgba(30, 30, 30, 0.3), rgba(30, 30, 30, 0.3)), url(images/csimage.jpg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    margin-top: 0;
+}
+
+/* nav .container-fluid{
+    margin: 40px;
+} */
+
+nav .container-fluid .home-nav {
+    margin: 40px;
+}
+
+.homeh1 {
+    font-style: "Dancing Script", cursive;
+    /* color: firebrick; */
+    font-size: 100px;
+    text-align: center;
+    margin: 250px;
+    text-shadow: 3px 3px 5px pink;
+    transition: transform 1s;
+    position: relative;
+    animation-name: homeh1-anim;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+}
+
+.homeh1:hover {
+    transform: scale(1.05);
+}
+
+@keyframes homeh1-anim {
+  0%   {color:firebrick;}
+  25%  {color:darkblue;}
+  50%  {color:darkorchid;}
+  75%  {color:darkgreen;}
+  100% {color:firebrick;}
+}
+
+.title {
+    font-style: "Dancing Script", cursive;
+    color: wheat;
+    font-size: 100px;
+    text-align: center;
+    margin: 0px;
+    text-shadow: 5px 5px 8px lightblue;
+    transition: transform 1s;
+    position: relative;
+    animation-name: title-anim;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+
+.title:hover {
+    transform: scale(1.05);
+}
+
+
+
+@keyframes title-anim {
+  0%   {color:wheat; text-shadow: 5px 5px 8px lightblue;}
+  25%  {color:lightpink; text-shadow: 5px 5px 8px red;}
+  50%  {color:lightskyblue; text-shadow: 5px 5px 8px pink;}
+  75%  {color:lightgreen; text-shadow: 5px 5px 8px orange;}
+  100% {color:wheat; text-shadow: 5px 5px 8px lightblue;}
+}
+
+
+
+.nav-link {
+    transition: transform 0.5s;
+}
+
+.nav-link:hover {
+    transform: scale(1.1);
+}
+
+
+.navbar-nav .nav-link.active {
+    background-color: #28a745;
+    color: white;
+    font-weight: bolder;
+    border-radius: 10px;
+}
+
+.homeh2 {
+    text-align: center;
+    font-size: 60px;
+    margin: 50px;
+    color: white;
+    font-family: cursive;
+}
+
+.video-section {
+    margin: 50px;
+    width: 100%;
+}
+
+.video-label {
+    margin-top: 80px;
+    margin-bottom: 20px;
+    font-size: large;
+}
+
+.videos {
+    justify-content: space-evenly;
+    width: 380px;
+    border: 5px solid lightcyan;
+    border-radius: 5px;
+}
+
+.mpsection {
+    margin-top: 200px;
+    margin: 20px;
+}
+
+.mpsection .row {
+    margin-top: 5%;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 30px;
+}
+
+.masterpieces {
+    flex-basis: 30%;
+    position: relative;
+    overflow: hidden;
+    background-color: whitesmoke;
+    border-radius: 10px;
+    margin-bottom: 5%;
+    padding: 20px 14px;
+    box-sizing: border-box;
+    transition: 0.5s;
+    /* margin-left: 20px; */
+    height: 300px;
+    width: 250px;
+    object-fit: cover;
+}
+
+.masterpieces:hover {
+    box-shadow: 5px 5px 15px lightskyblue;
+    transform: scale(1.02);
+}
+
+
+
+footer {
+    margin: 0;
+}
+
+.ft-title {
+    margin: 15px 0;
+}
+
+@media screen and (max-width:576px) {
+    .ft-title {
+        margin-top: 100px;
+    }
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    margin: 5px;
+    /* padding: 5px; */
+    display: inline-block;
+    transition: transform 0.5s;
+}
+
+footer a:hover {
+    transform: scale(1.2);
+    color: lightgrey;
+    /* border: 1px solid gray; */
+    border-radius: 5px;
+}
+
+footer img {
+    height: 50px;
+    width: 50px;
+    padding: 5px;
+}
+
+footer img:hover {
+    border: none;
+}
+
+footer p {
+    margin: 10px;
+    padding: 5px;
+}
+
+
+/* Exhibition page */
+
+.pg-title {
+    color: maroon;
+    font-size: 50px;
+    text-align: center;
+    font-family: Helvetica;
+    margin-top: 50px;
+    background-color: whitesmoke;
+    width: 100%;
+    border-radius: 10px;
+
+}
+
+/* .title-bg{
+    position: relative;
+    animation-name: title-bg;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+} */
+
+/* @keyframes title-bg {
+  0%   {background-color:white;}
+  25%  {background-color:lightpink;}
+  50%  {background-color:lightblue;}
+  75%  {background-color:lightgreen;}
+  100% {background-color:white;}
+} */
+
+.ex-card-container {
+    margin: 10px;
+    justify-content: center;
+    width: 100%;
+}
+
+.ex-card {
+    margin: 50px auto;
+    padding: 10px;
+    background-color: lightcyan;
+    width: 350px;
+    transition: transform 0.5s;
+    margin-top: 100px;
+}
+
+.ex-card:hover {
+    box-shadow: 5px 5px 8px darkgrey;
+    transform: scale(1.02);
+}
+
+/* About us page */
+
+.abt-text {
+    margin: 50px;
+    transition: transform 1s;
+}
+
+.abt-text:hover {
+    transform: scale(1.05);
+}
+
+.card-container {
+    display: flex;
+    gap: 10px;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.abt-card {
+    width: 350px;
+    margin: 50px 10px;
+    background-color: lightblue;
+    transition: transform 1s;
+}
+
+.abt-card:hover {
+    box-shadow: 3px 3px 5px khaki;
+    transform: scale(1.05);
+}
+
+/* Artists page */
+.art-title {
+    color: antiquewhite;
+    margin-top: 100px;
+    margin-left: 100px;
+}
+
+.art-card-container {
+    /* display: flex; */
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 50px;
+    margin-top: 20px;
+}
+
+.art-card {
+    margin-top: 20px;
+    justify-content: space-evenly;
+    transition: transform 1s;
+}
+
+.art-card:hover {
+    transform: scale(1.05);
+    box-shadow: 5px 5px 8px gray;
+}
+
+.art-card-title {
+    padding: 5px;
+    border-radius: 5px;
+}
+
+/* Contact Us page */
+
+.contact-h4 {
+    margin: 20px;
+    padding: 10px;
+    color: aliceblue;
+}
+
+.contact-info {
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.info {
+    justify-content: center;
+}
+
+form {
+    margin: 100px 200px;
+}
+
+.input {
+    background-color: lightgray;
+    margin: 20px;
+    padding: 10px;
+    color: black;
+    border: 2px inset lightgoldenrodyellow;
+
+}
+
+.input:hover {
+    background-color: white;
+    border: 2px inset khaki;
+}
+
+.comments-text-area {
+    height: 150px;
+    width: 400px;
+}
+
+.contact-us-btn {
+    height: 40px;
+    width: 80px;
+    float: right;
+    margin-right: 100px;
+    padding: 8px;
+    transition: transform 1s;
+    box-shadow: 1s;
+}
+
+.contact-us-btn:hover {
+    box-shadow: 4px 4px 8px lightskyblue;
+    transform: scale(1.05);
+    border: 2px inset yellow;
+}
+
+.thank-img {
+    display: block;
+    margin: auto;
+}
+
+.contact-media {
+    margin: 100px;
+    padding: 30px;
+}
+
+.contact-img {
+    height: 50px;
+    width: 50px;
+    margin: 10px;
+}

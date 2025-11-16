@@ -1,0 +1,29 @@
+.gallery-title{
+    margin: 20px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.painting-container{
+    gap: 30px;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.painting{
+    
+}
+
+.painting-img{
+    height: 300px;
+    width: 100%;
+}
+
+.end-message{
+    margin-top: 50px;
+    padding: 50px;
+    height: 200px;
+    width: 100%;
+    font-size: 30px;
+    border-radius: 5px;
+}
